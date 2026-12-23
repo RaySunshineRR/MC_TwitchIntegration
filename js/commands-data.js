@@ -392,6 +392,7 @@ window.TWITCHCRAFT_STORE = {
 
   curses: [
     { name: "Angry Bee", cmd: "#angrybee", desc: "Bee that pelts you with eggs." },
+    { name: "Axolotl Raid", cmd: "#raid_axolotl", desc: "Axolotls led by Destroyer 911." },
     { name: "Bad Bat", cmd: "#badbat", desc: "Steals a hotbar item, mends it, and flees." },
     { name: "Bad Knight", cmd: "#badknight", desc: "Mounted skeleton hunter." },
     { name: "Bad Potato", cmd: "#badpotato", desc: "Crafts become poisonous potatoes." },
